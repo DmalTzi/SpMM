@@ -2,3 +2,4 @@
 SpMM
 datasets/
 .vscode/
+.venv
